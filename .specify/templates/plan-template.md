@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **技术栈合规性**: 是否完全符合 VitePress + TypeScript (严格模式) + pnpm?
+- [ ] **样式架构**: 是否计划使用 SCSS + 变量映射 + BEM/Scoped?
+- [ ] **组件开发**: 是否确保仅使用 Vue 3 Composition API (`<script setup>`)?
+- [ ] **部署路径**: 是否包含 GitHub Actions (`deploy.yml`) 部署逻辑?
+- [ ] **类型安全**: 是否承诺不使用 `any` 类型?
 
 ## Project Structure
 

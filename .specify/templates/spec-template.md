@@ -75,6 +75,12 @@
 - What happens when [boundary condition]?
 - How does system handle [error scenario]?
 
+## Technical Compliance *(mandatory)*
+
+- **TS-001**: 所有代码必须通过 TypeScript 严格模式检查，严禁使用 `any`。
+- **VU-001**: 必须使用 `<script setup lang="ts">` 语法。
+- **ST-001**: 样式必须使用 SCSS，并遵循 BEM 或 Scoped 隔离规范。
+
 ## Requirements *(mandatory)*
 
 <!--
