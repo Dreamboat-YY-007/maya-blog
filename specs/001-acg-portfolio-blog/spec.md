@@ -18,7 +18,16 @@
 **Acceptance Scenarios**:
 
 1. **Given** 初始进入页面为“个人模式”，**When** 点击切换至“焦点模式”，**Then** 动漫背景图消失，Live2D 小部件隐藏，页面整体呈现极简专业风格。
-2. **Given** 处于“焦点模式”，**When** 刷新页面，**Then** 系统应记住之前的模式选择（或默认为焦点模式，待定），确保一致的阅读体验。
+2. **Given** 处于“焦点模式”，**When** 刷新页面，**Then** 系统应通过 LocalStorage 记住选择，继续保持“焦点模式”。
+
+## Clarifications
+
+### Session 2026-02-24
+- Q: 模式选择的持久化逻辑 → A: 使用 LocalStorage 持久化
+- Q: 内容数据的来源与管理方式 → A: 本地 Markdown 文件 (SSG)
+- Q: Live2D 小部件的具体集成技术 → A: 使用 `oh-my-live2d` 库
+- Q: “动漫层”元素的具体范围 → A: 全屏背景 + 固定角落小部件 + 浮动粒子
+- Q: HiLegal 演示组件的数据驱动方式 → A: Props 驱动的 Mock 数据
 
 ---
 
@@ -63,16 +72,18 @@
 
 ### Functional Requirements
 
-- **FR-001**: 系统必须提供一个 `LayoutWrapper` 组件，通过 `v-if` 或 `v-show` 结合全局状态控制“动漫层”的可见性。
+- **FR-001**: 系统必须提供一个 `LayoutWrapper` 组件，控制“动漫层”（包含全屏背景、固定位置的 Live2D 小部件及浮动粒子效果）的可见性。
 - **FR-002**: 首页核心区域必须实现具有 `backdrop-filter: blur()` 特效的玻璃质感组件。
-- **FR-003**: 必须支持 `/posts`（技术博客）、`/projects/hilegal`（项目展示）和 `/about`（个人简历）三个主要路由。
-- **FR-004**: HiLegal 演示页面必须通过 `components/demo/` 目录下的独立组件进行嵌入。
-- **FR-005**: `Live2DWidget.vue` 必须使用 `defineAsyncComponent` 或动态 `import()` 进行延迟加载。
+- **FR-003**: 必须支持 `/posts`（技术博客）、`/projects/hilegal`（项目展示）和 `/about`（个人简历）三个主要路由。内容需通过本地 Markdown 文件存储。
+- **FR-004**: HiLegal 演示页面必须通过 `components/demo/` 目录下的独立组件进行嵌入。这些组件需支持通过 Props 注入 Mock 数据以展示不同交互状态。
+- **FR-005**: `Live2DWidget.vue` 必须使用 `oh-my-live2d` 库，并通过 `defineAsyncComponent` 进行延迟加载，以确保不影响首屏 LCP 指标。
+- **FR-006**: 系统应具备 Markdown 解析能力，自动将指定目录下的 `.md` 文件转换为页面内容。
 
 ### Key Entities
 
 - **UIState**: 管理当前的主题模式（`focus` | `personal`）。
-- **ProjectCase**: 定义项目案例的数据结构（标题、简介、技术栈、Demo 引用）。
+- **Post**: 技术文章实体，包含 Frontmatter（标题、日期、标签）和 Markdown 内容。
+- **ProjectCase**: 定义项目案例的数据结构，包含名称、描述、技术栈、封面图及 Demo 组件名称。
 
 ## Success Criteria *(mandatory)*
 
