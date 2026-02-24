@@ -1,0 +1,7 @@
+# ProjectCase Frontmatter Schema
+title: string
+techStack: array of strings
+demoComponent: string (component name in components/demo/)
+mockData: object (data to pass to the demo component)
+githubUrl: string (uri)
+coverImage: string (path)
