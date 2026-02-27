@@ -1,12 +1,12 @@
-﻿# maya-blog Development Guidelines
+# maya-blog 开发指南
 
-Auto-generated from all feature plans. Last updated: 2026-02-24
+从所有功能计划中自动生成。最后更新时间：2026-02-24
 
-## Active Technologies
+## 活跃技术栈
 
-- TypeScript (Strict Mode) / VitePress (Latest) + Vue 3, oh-my-live2d, pnpm, Sass (SCSS) (001-acg-portfolio-blog)
+- TypeScript (严格模式) / VitePress (最新版) + Vue 3, oh-my-live2d, pnpm, Sass (SCSS) (001-acg-portfolio-blog)
 
-## Project Structure
+## 项目结构
 
 ```text
 backend/
@@ -14,17 +14,17 @@ frontend/
 tests/
 ```
 
-## Commands
+## 命令
 
 npm test; npm run lint
 
-## Code Style
+## 代码风格
 
-TypeScript (Strict Mode) / VitePress (Latest): Follow standard conventions
+TypeScript (严格模式) / VitePress (最新版)：遵循标准规范
 
-## Recent Changes
+## 最近变更
 
-- 001-acg-portfolio-blog: Added TypeScript (Strict Mode) / VitePress (Latest) + Vue 3, oh-my-live2d, pnpm, Sass (SCSS)
+- 001-acg-portfolio-blog: 添加了 TypeScript (严格模式) / VitePress (最新版) + Vue 3, oh-my-live2d, pnpm, Sass (SCSS)
 
 <!-- MANUAL ADDITIONS START -->
 <!-- MANUAL ADDITIONS END -->

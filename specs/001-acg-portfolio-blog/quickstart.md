@@ -1,4 +1,4 @@
-# Quickstart: ACG Portfolio Blog
+# 快速上手：ACG 作品集博客
 
 ## 环境准备
 1. 确保安装了 **pnpm**。
