@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress';
 
 export default defineConfig({
   lang: 'zh-CN',
-  base: '/maya-blog/', // 👈 新增这一行！注意前后都必须有斜杠 '/'
+  base: '/maya-blog.github.io/', // 👈 新增这一行！注意前后都必须有斜杠 '/'
   title: 'Maya 的博客',
   description: 'ACG 作品集与技术博客',
   themeConfig: {
