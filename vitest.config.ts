@@ -1,9 +1,15 @@
-import { defineConfig } from 'vitest/config'
-import vue from '@vitejs/plugin-vue'
-import { resolve } from 'path'
+import { defineConfig } from 'vitest/config';
+import vue from '@vitejs/plugin-vue';
+import { resolve } from 'path';
+import { codeInspectorPlugin } from 'code-inspector-plugin';
 
 export default defineConfig({
-  plugins: [vue()],
+  plugins: [
+    // vue(),
+    codeInspectorPlugin({
+      bundler: 'vite',
+    }),
+  ],
   test: {
     environment: 'happy-dom',
     globals: true,
@@ -14,4 +20,4 @@ export default defineConfig({
       '@': resolve(__dirname, './docs/.vitepress/theme'),
     },
   },
-})
+});

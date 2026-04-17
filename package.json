@@ -18,9 +18,10 @@
   "packageManager": "pnpm@10.12.4",
   "devDependencies": {
     "@playwright/test": "^1.58.2",
+    "@vitejs/plugin-vue": "^6.0.6",
     "@vitest/ui": "^4.0.18",
+    "code-inspector-plugin": "^1.5.1",
     "happy-dom": "^20.7.0",
-    "oh-my-live2d": "^0.19.3",
     "playwright": "^1.58.2",
     "sass": "^1.97.3",
     "typescript": "^5.9.3",

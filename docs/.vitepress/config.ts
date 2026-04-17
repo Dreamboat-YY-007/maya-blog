@@ -4,12 +4,12 @@ export default defineConfig({
   lang: 'zh-CN',
   base: '/maya-blog/', // 👈 新增这一行！注意前后都必须有斜杠 '/'
   title: 'Maya 的博客',
-  description: 'ACG 作品集与技术博客',
+  description: '前端工程师作品集与技术博客',
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
       { text: '项目', link: '/projects/hilegal' },
-      { text: '博客', link: '/posts/' },
+      { text: '博客', link: '/posts/first-post' },
       { text: '关于', link: '/about' },
     ],
     sidebar: {

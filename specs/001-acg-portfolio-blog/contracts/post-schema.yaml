@@ -1,6 +1,0 @@
-# Post Frontmatter Schema
-title: string
-date: date (YYYY-MM-DD)
-description: string
-tags: array of strings
-layout: string (default: doc)

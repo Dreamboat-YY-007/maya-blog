@@ -4,11 +4,4 @@
   --maya-glass-bg: rgba(255, 255, 255, 0.7);
   --maya-glass-border: rgba(255, 255, 255, 0.3);
   --maya-glass-blur: 10px;
-  
-  // Mode specific
-  --maya-anime-display: block;
-}
-
-[data-theme='focus'] {
-  --maya-anime-display: none;
 }
