@@ -1,6 +1,10 @@
 import { defineConfig } from 'vitepress';
+import { codeInspectorPlugin } from 'code-inspector-plugin';
 
 export default defineConfig({
+  vite: {
+    plugins: [codeInspectorPlugin({ bundler: 'vite' })],
+  },
   lang: 'zh-CN',
   base: '/maya-blog/', // 👈 新增这一行！注意前后都必须有斜杠 '/'
   title: 'Maya 的博客',
@@ -8,7 +12,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: '项目', link: '/projects/hilegal' },
+      { text: '项目', link: '/projects/my-project' },
       { text: '博客', link: '/posts/first-post' },
       { text: '关于', link: '/about' },
     ],
@@ -16,7 +20,7 @@ export default defineConfig({
       '/projects/': [
         {
           text: '项目展示',
-          items: [{ text: 'HiLegal 项目', link: '/projects/hilegal' }],
+          items: [{ text: '示例项目', link: '/projects/my-project' }],
         },
       ],
       '/posts/': [

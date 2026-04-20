@@ -5,7 +5,7 @@ import { codeInspectorPlugin } from 'code-inspector-plugin';
 
 export default defineConfig({
   plugins: [
-    // vue(),
+    vue(),
     codeInspectorPlugin({
       bundler: 'vite',
     }),

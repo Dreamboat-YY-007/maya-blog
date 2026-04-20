@@ -1,7 +1,27 @@
 // docs/.vitepress/theme/styles/_variables.scss
 
 :root {
-  --maya-glass-bg: rgba(255, 255, 255, 0.7);
-  --maya-glass-border: rgba(255, 255, 255, 0.3);
-  --maya-glass-blur: 10px;
+  --maya-glass-bg: rgba(255, 255, 255, 0.65);
+  --maya-glass-border: rgba(200, 180, 240, 0.3);
+  --maya-glass-blur: 14px;
+
+  --maya-color-a: #f472b6;
+  --maya-color-b: #a78bfa;
+  --maya-color-c: #38bdf8;
+
+  --maya-gradient-text: linear-gradient(90deg, #f472b6, #a78bfa, #38bdf8);
+  --maya-gradient-card: linear-gradient(135deg, rgba(255,255,255,0.7) 0%, rgba(240,230,255,0.5) 100%);
+
+  --maya-shadow-card:
+    0 2px 8px rgba(124, 58, 237, 0.08),
+    0 8px 24px rgba(224, 64, 160, 0.1);
+}
+
+.dark {
+  --maya-glass-bg: rgba(18, 8, 36, 0.72);
+  --maya-glass-border: rgba(124, 58, 237, 0.25);
+  --maya-gradient-card: linear-gradient(135deg, rgba(30,15,60,0.8) 0%, rgba(15,10,40,0.7) 100%);
+  --maya-shadow-card:
+    0 2px 8px rgba(124, 58, 237, 0.2),
+    0 8px 24px rgba(224, 64, 160, 0.15);
 }

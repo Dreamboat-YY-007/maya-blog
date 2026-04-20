@@ -1,32 +1,182 @@
 // docs/.vitepress/theme/styles/index.scss
 @import './variables';
 
-.glass-card {
-  background: var(--maya-glass-bg);
-  backdrop-filter: blur(var(--maya-glass-blur));
-  border: 1px solid var(--maya-glass-border);
-  border-radius: 12px;
-  padding: 20px;
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+@keyframes gradient-shift {
+  0%   { background-position: 0% center; }
+  100% { background-position: 200% center; }
 }
 
-// Override VitePress home hero
+// ─── 卡片 ────────────────────────────────────────────────────
+.glass-card {
+  background: var(--maya-gradient-card);
+  backdrop-filter: blur(var(--maya-glass-blur));
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: var(--maya-shadow-card);
+  border: 1px solid var(--maya-glass-border);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow:
+      0 4px 12px rgba(124, 58, 237, 0.14),
+      0 16px 32px rgba(224, 64, 160, 0.14);
+  }
+}
+
+// ─── Hero 区 ─────────────────────────────────────────────────
 .VPHero {
   .container {
-    background: var(--maya-glass-bg);
+    background: var(--maya-gradient-card);
     backdrop-filter: blur(var(--maya-glass-blur));
     border: 1px solid var(--maya-glass-border);
     border-radius: 24px;
-    padding: 40px;
+    padding: 48px 40px;
     margin-top: 20px;
+    box-shadow: var(--maya-shadow-card);
+  }
+
+  .name {
+    font-size: clamp(2.2rem, 5vw, 3.6rem) !important;
+    font-weight: 900 !important;
+    background: var(--maya-gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    background-size: 200% auto;
+    animation: gradient-shift 5s linear infinite;
+  }
+
+  .text {
+    font-weight: 700 !important;
+    color: var(--maya-color-b) !important;
+  }
+
+  .action .VPButton {
+    border-radius: 999px !important;
+    font-weight: 600 !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(124, 58, 237, 0.3) !important;
+    }
+  }
+
+  .VPButton.brand {
+    background: var(--maya-gradient-text) !important;
+    background-size: 200% auto !important;
+    animation: gradient-shift 5s linear infinite !important;
+    border: none !important;
+    color: #fff !important;
   }
 }
 
-.VPFeatures {
-  .VPFeature {
-    background: var(--maya-glass-bg) !important;
-    backdrop-filter: blur(var(--maya-glass-blur)) !important;
-    border: 1px solid var(--maya-glass-border) !important;
+// ─── Features 卡片 ────────────────────────────────────────────
+.VPFeatures .VPFeature {
+  background: var(--maya-gradient-card) !important;
+  backdrop-filter: blur(var(--maya-glass-blur)) !important;
+  border: 1px solid var(--maya-glass-border) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--maya-shadow-card) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+
+  &:hover {
+    transform: translateY(-4px) !important;
+    box-shadow:
+      0 4px 12px rgba(124, 58, 237, 0.14),
+      0 16px 32px rgba(224, 64, 160, 0.14) !important;
   }
 }
 
+// ─── 导航栏 ───────────────────────────────────────────────────
+.VPNav {
+  backdrop-filter: blur(20px) saturate(150%) !important;
+  background: rgba(255, 255, 255, 0.7) !important;
+  border-bottom: 1px solid var(--maya-glass-border) !important;
+  box-shadow: 0 2px 16px rgba(124, 58, 237, 0.08) !important;
+}
+
+.dark .VPNav {
+  background: rgba(12, 4, 24, 0.8) !important;
+}
+
+.VPNavBarTitle .title {
+  background: var(--maya-gradient-text) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  background-size: 200% auto !important;
+  animation: gradient-shift 5s linear infinite !important;
+  font-weight: 800 !important;
+}
+
+.VPNavBarMenu .VPNavBarMenuLink,
+.VPNavBarMenu .VPNavBarMenuGroup > .button {
+  color: var(--vp-c-text-1) !important;
+  font-weight: 600 !important;
+  transition: color 0.2s !important;
+
+  &:hover { color: var(--maya-color-b) !important; }
+}
+
+// ─── 侧边栏 ───────────────────────────────────────────────────
+.VPSidebar {
+  background: rgba(255, 255, 255, 0.6) !important;
+  backdrop-filter: blur(16px) !important;
+  border-right: 1px solid var(--maya-glass-border) !important;
+}
+
+.dark .VPSidebar {
+  background: rgba(10, 4, 22, 0.75) !important;
+}
+
+.VPSidebarItem .text {
+  color: var(--vp-c-text-1) !important;
+}
+
+.VPSidebarItem.is-active > .item .text {
+  color: var(--maya-color-b) !important;
+  font-weight: 700 !important;
+}
+
+.VPSidebarItem > .item:hover .text {
+  color: var(--maya-color-a) !important;
+}
+
+// ─── 文章内容区 ───────────────────────────────────────────────
+.VPDoc .content-container {
+  background: var(--maya-gradient-card);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid var(--maya-glass-border);
+  padding: 36px 44px;
+  box-shadow: var(--maya-shadow-card);
+  margin-top: 12px;
+}
+
+.vp-doc h1 {
+  background: var(--maya-gradient-text);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200% auto;
+  animation: gradient-shift 5s linear infinite;
+  font-weight: 900;
+}
+
+.vp-doc h2 {
+  border-left: 3px solid var(--maya-color-b);
+  padding-left: 12px;
+  border-bottom: none !important;
+}
+
+.vp-doc h3 {
+  color: var(--maya-color-b);
+}
+
+// ─── 代码块 ───────────────────────────────────────────────────
+.vp-doc div[class*='language-'] {
+  border-radius: 12px !important;
+  border: 1px solid var(--maya-glass-border);
+}
