@@ -2,7 +2,7 @@
 title: 我的第一篇技术博客
 date: 2026-02-25
 tags: ['Vue', 'VitePress', 'TS']
-description: 搭建一个带有 ACG 元素气息的专业作品集博客。
+description: 搭建一个专业作品集博客。
 ---
 
 # 我的第一篇技术博客
@@ -17,7 +17,3 @@ VitePress 的速度极快且配置简单。对于想要一个极简但功能强�
 const hello = "world";
 console.log(hello);
 ```
-
-## 集成 ACG 元素
-
-通过使用 `LayoutWrapper`，我可以轻松地在纯粹阅读的“焦点模式”和带有动漫元素的“个人模式”之间切换。

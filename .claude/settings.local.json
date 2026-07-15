@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add *)",
+      "Bash(gh api *)",
+      "WebFetch(domain:github.com)",
+      "Bash(pnpm remove *)"
+    ]
+  }
+}
