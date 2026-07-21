@@ -7,32 +7,33 @@ hero:
   tagline: "用代码构筑美感，用设计传递温度。每一行 CSS 都是一次创作，每一个交互都是一场对话。"
   actions:
     - theme: brand
-      text: 探索项目
-      link: /projects/my-project
-    - theme: alt
       text: 技术博客
-      link: /posts/first-post
+      link: /01-foundation/
+    - theme: alt
+      text: 项目经验
+      link: /02-pitfalls/
     - theme: alt
       text: 关于我
       link: /about
 
 features:
-  - icon: "🎨"
-    title: "专业作品集"
-    details: "深度参与从 0 到 1 的产品建设，覆盖需求分析、原型设计、前端实现到性能调优的完整链路，拥有丰富的复杂业务落地经验。"
-  - icon: "✨"
-    title: "精雕细琢的 UI"
-    details: "沉迷于每一个过渡动画的曲线、每一处阴影的层次、每一个颜色的冷暖关系。相信视觉细节是区分普通产品与卓越产品的关键。"
-  - icon: "⚡"
-    title: "极致性能"
-    details: "代码分割、懒加载、虚拟列表、Tree Shaking——不满足于功能可用，追求在任何设备上都丝滑流畅的极致体验。"
+  - icon: "🤖"
+    title: "AI 驱动与研发提效"
+    details: "深耕 AI 应用层开发与辅助编程，打通 Figma MCP Server 到代码生成闭环，精通 SSE 流式渲染与大模型 Debug 重构。"
+  - icon: "🏗️"
+    title: "架构设计与同源多端"
+    details: "主导中大型 SaaS 及 AI 应用架构，落地“一套代码、多端运行”的同源架构，兼顾 Nuxt SSR 深度 SEO 优化与私有化部署。"
   - icon: "🧩"
     title: "组件化思维"
-    details: "热爱构建可复用、可测试、可扩展的组件系统。从设计令牌到业务组件，每一层抽象都有其意义。"
+    details: "精通 Element Plus、Ant Design 等主流 UI 组件库；擅长构建高复用、高扩展的业务组件与 ECharts 复杂数据可视化图表。"
+  - icon: "⚡"
+    title: "前端工程化"
+    details: "重度使用 TS + SCSS/Tailwind 实现复杂响应式布局；熟练掌握 Vite/Webpack 与 pnpm Monorepo 架构，了解 CI/CD 自动化部署。"
   - icon: "📖"
     title: "持续学习"
-    details: "技术栈在扩张，好奇心从未停止。WebGL、Three.js、Rust WASM——永远有下一座山等待攀登。"
-  - icon: "🌈"
-    title: "极繁美学"
-    details: "拒绝贫乏的留白，拥抱层次、密度与色彩的共鸣。相信丰富不等于杂乱，细节是最好的奢侈品。"
+    details: "保持对前沿技术的敏锐度，积极探索 Agentic 工作流、OpenSpec 标准与新型前端工具链，用好奇心驱动技术边界扩张。"
+  - icon: "🎯"
+    title: "业务高质交付"
+    details: "深度参与需求评审与体验建议全流程保障项目高质量交付落地。"
+    # ，具备 Uni-app 移动端与小程序开发及高效联调能力
 ---

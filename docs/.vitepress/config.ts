@@ -16,6 +16,7 @@ export default defineConfig({
       { text: '💣 经验', link: '/02-pitfalls/' },
       { text: '🌌 探索', link: '/03-exploration/' },
       { text: '🗃️ 沙盒', link: '/04-sandbox/' },
+      { text: '🛠️ 自用工具', link: '/tools/' },
       { text: '关于', link: '/about' },
     ],
     sidebar: {
@@ -182,17 +183,14 @@ export default defineConfig({
         },
       ],
 
-      // ─── 旧内容（保留）─────────────────────────────────────
-      '/projects/': [
+      // ─── 🛠️ 自用工具 ──────────────────────────────────────────
+      '/tools/': [
         {
-          text: '项目展示',
-          items: [{ text: '示例项目', link: '/projects/my-project' }],
-        },
-      ],
-      '/posts/': [
-        {
-          text: '技术博客',
-          items: [{ text: '我的第一篇文章', link: '/posts/first-post' }],
+          text: '🛠️ 自用工具',
+          items: [
+            { text: '总览', link: '/tools/' },
+            { text: '⏳ 倒计时时刻', link: '/tools/countdown' },
+          ],
         },
       ],
     },
