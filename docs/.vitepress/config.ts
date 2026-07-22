@@ -9,6 +9,9 @@ export default defineConfig({
   base: '/maya-blog/', // 👈 新增这一行！注意前后都必须有斜杠 '/'
   title: 'Maya',
   description: '前端工程师作品集与技术博客',
+  head: [
+    ['meta', { name: 'referrer', content: 'no-referrer' }]
+  ],
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
@@ -64,6 +67,21 @@ export default defineConfig({
                 {
                   text: '动画曲线',
                   link: '/01-foundation/css-tricks/animation',
+                },
+              ],
+            },
+            {
+              text: 'SDD (规范驱动开发)',
+              link: '/01-foundation/sdd/',
+              collapsed: false,
+              items: [
+                {
+                  text: 'AI 驱动开发：Spec-Kit Vue3 个人博客',
+                  link: '/01-foundation/sdd/spec-kit-vue3-blog',
+                },
+                {
+                  text: 'Nuxt 4 项目秒建纯净脚手架',
+                  link: '/01-foundation/sdd/nuxt4-boilerplate',
                 },
               ],
             },
