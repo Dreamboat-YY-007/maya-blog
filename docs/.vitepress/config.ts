@@ -16,8 +16,9 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '🧱 基础', link: '/01-foundation/' },
+      { text: '🚀 进阶', link: '/05-advanced/' },
       { text: '💣 经验', link: '/02-pitfalls/' },
-      { text: '🌌 探索', link: '/03-exploration/' },
+      // { text: '🌌 探索', link: '/03-exploration/' },
       { text: '🗃️ 沙盒', link: '/04-sandbox/' },
       { text: '🛠️ 自用工具', link: '/tools/' },
       { text: '关于', link: '/about' },
@@ -70,18 +71,28 @@ export default defineConfig({
                 },
               ],
             },
+          ],
+        },
+      ],
+
+      // ─── 🚀 进阶知识与实践 ──────────────────────────────────
+      '/05-advanced/': [
+        {
+          text: '🚀 进阶知识与实践',
+          items: [
+            { text: '总览', link: '/05-advanced/' },
             {
               text: 'SDD (规范驱动开发)',
-              link: '/01-foundation/sdd/',
+              link: '/05-advanced/sdd/',
               collapsed: false,
               items: [
                 {
                   text: 'AI 驱动开发：Spec-Kit Vue3 个人博客',
-                  link: '/01-foundation/sdd/spec-kit-vue3-blog',
+                  link: '/05-advanced/sdd/spec-kit-vue3-blog',
                 },
                 {
                   text: 'Nuxt 4 项目秒建纯净脚手架',
-                  link: '/01-foundation/sdd/nuxt4-boilerplate',
+                  link: '/05-advanced/sdd/nuxt4-boilerplate',
                 },
               ],
             },

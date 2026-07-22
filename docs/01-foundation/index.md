@@ -7,4 +7,3 @@
 - [JS / TS 原理](./js-ts/) — 语言层面的原理级知识点记录
 - [Vue 生态](./vue-ecosystem/) — Vue 3 / Nuxt 4 等框架学习笔记
 - [CSS Tricks](./css-tricks/) — 样式与动画实现的碎片化记录
-- [SDD (规范驱动开发)](./sdd/) — 规范与契约驱动的开发实践与流程
