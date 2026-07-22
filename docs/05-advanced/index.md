@@ -4,4 +4,9 @@
 
 ## 子模块
 
-- [SDD (规范驱动开发)](./sdd/) — 规范与契约驱动的开发实践与流程
+<div class="tool-list">
+  <a href="./sdd/" class="tool-link-item">
+    <span class="tool-name">SDD (规范驱动开发)</span>
+    <span class="tool-desc">— 规范与契约驱动的开发实践与流程</span>
+  </a>
+</div>

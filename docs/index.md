@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: 技术博客
-      link: /01-foundation/
+      link: /05-advanced/
     - theme: alt
       text: 项目经验
       link: /02-pitfalls/
