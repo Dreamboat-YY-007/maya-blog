@@ -50,6 +50,10 @@
   .text {
     font-weight: 700 !important;
     color: var(--maya-color-b) !important;
+
+    @media (min-width: 768px) {
+      white-space: nowrap !important;
+    }
   }
 
   .action .VPButton {
@@ -155,6 +159,28 @@
   margin-top: 12px;
 }
 
+.VPDoc.has-aside .content-container {
+  max-width: 703px !important; // Increased by 15px (original 688px)
+}
+
+.VPDoc:not(.has-sidebar) .content {
+  @media (min-width: 960px) {
+    max-width: 767px !important; // Increased by 15px (original 752px)
+  }
+  @media (min-width: 1440px) {
+    max-width: 799px !important; // Increased by 15px (original 784px)
+  }
+}
+
+.VPDoc:not(.has-sidebar) .container {
+  @media (min-width: 960px) {
+    max-width: 1007px !important; // Increased by 15px (original 992px)
+  }
+  @media (min-width: 1440px) {
+    max-width: 1119px !important; // Increased by 15px (original 1104px)
+  }
+}
+
 .vp-doc h1 {
   background: var(--maya-gradient-text);
   -webkit-background-clip: text;
@@ -179,4 +205,49 @@
 .vp-doc div[class*='language-'] {
   border-radius: 12px !important;
   border: 1px solid var(--maya-glass-border);
+}
+
+// ─── 工具列表专属样式 ─────────────────────────────────────────
+.tool-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.tool-link-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: var(--maya-gradient-card);
+  backdrop-filter: blur(var(--maya-glass-blur));
+  border: 1px solid var(--maya-glass-border);
+  box-shadow: var(--maya-shadow-card);
+  text-decoration: none !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+
+  &:hover {
+    transform: translateY(-2px) translateX(4px);
+    border-color: var(--maya-color-b);
+    box-shadow:
+      0 4px 12px rgba(124, 58, 237, 0.14),
+      0 12px 24px rgba(224, 64, 160, 0.14);
+  }
+
+  .tool-name {
+    font-weight: 700;
+    font-size: 1.05rem;
+    background: var(--maya-gradient-text);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    background-size: 200% auto;
+  }
+
+  .tool-desc {
+    font-size: 0.9rem;
+    color: var(--vp-c-text-2);
+  }
 }

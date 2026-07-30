@@ -7,15 +7,21 @@ export default defineConfig({
   },
   lang: 'zh-CN',
   base: '/maya-blog/', // 👈 新增这一行！注意前后都必须有斜杠 '/'
+  ignoreDeadLinks: true,
   title: 'Maya',
   description: '前端工程师作品集与技术博客',
+  head: [
+    ['meta', { name: 'referrer', content: 'no-referrer' }]
+  ],
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
       { text: '🧱 基础', link: '/01-foundation/' },
+      { text: '🚀 进阶', link: '/05-advanced/' },
       { text: '💣 经验', link: '/02-pitfalls/' },
-      { text: '🌌 探索', link: '/03-exploration/' },
+      // { text: '🌌 探索', link: '/03-exploration/' },
       { text: '🗃️ 沙盒', link: '/04-sandbox/' },
+      { text: '🛠️ 自用工具', link: '/tools/' },
       { text: '关于', link: '/about' },
     ],
     sidebar: {
@@ -26,44 +32,64 @@ export default defineConfig({
           items: [
             { text: '总览', link: '/01-foundation/' },
             {
-              text: 'JS / TS 原理',
-              link: '/01-foundation/js-ts/',
+              text: 'Nuxt框架',
+              link: '/01-foundation/Nuxt框架/',
               collapsed: false,
               items: [
-                // TODO: 添加文章时在此追加，例如：
-                { text: '闭包与作用域', link: '/01-foundation/js-ts/closure' },
-                { text: '事件循环', link: '/01-foundation/js-ts/event-loop' },
-                { text: 'TS 泛型进阶', link: '/01-foundation/js-ts/generics' },
+                { text: 'Nuxt + BFF + AI 接口分层方案', link: '/01-foundation/Nuxt框架/Nuxt + BFF + AI 接口分层方案' },
+                { text: '完整 Nuxt 3 项目启动模板', link: '/01-foundation/Nuxt框架/完整 Nuxt 3 项目启动模板' },
               ],
             },
             {
-              text: 'Vue 生态',
-              link: '/01-foundation/vue-ecosystem/',
-              collapsed: true,
+              text: '基础概念',
+              link: '/01-foundation/基础概念/',
+              collapsed: false,
               items: [
-                {
-                  text: 'Reactivity 原理',
-                  link: '/01-foundation/vue-ecosystem/reactivity',
-                },
-                {
-                  text: 'Nuxt 4 实战',
-                  link: '/01-foundation/vue-ecosystem/nuxt4',
-                },
+                { text: 'Jenkins', link: '/01-foundation/基础概念/Jenkins' },
+                { text: 'Nextjs', link: '/01-foundation/基础概念/Nextjs' },
+                { text: 'Nodejs和Nginx', link: '/01-foundation/基础概念/Nodejs和Nginx' },
+                { text: 'nvm（node版本管理工具）', link: '/01-foundation/基础概念/nvm（node版本管理工具）' },
+                { text: 'pnpm', link: '/01-foundation/基础概念/pnpm' },
+                { text: '容器化部署 Docker', link: '/01-foundation/基础概念/容器化部署 Docker：基于nginx的dist' },
               ],
             },
             {
-              text: 'CSS Tricks',
-              link: '/01-foundation/css-tricks/',
-              collapsed: true,
+              text: '底层原理',
+              link: '/01-foundation/底层原理/',
+              collapsed: false,
               items: [
-                {
-                  text: '布局与 Flex',
-                  link: '/01-foundation/css-tricks/layout',
-                },
-                {
-                  text: '动画曲线',
-                  link: '/01-foundation/css-tricks/animation',
-                },
+                { text: 'JS 中的 Document对象', link: '/01-foundation/底层原理/JS 中的 Document对象' },
+                { text: 'JavaScript Promise 执行器', link: '/01-foundation/底层原理/JavaScript Promise 执行器函数详解' },
+                { text: 'Vue2+composition-api与Vue3', link: '/01-foundation/底层原理/Vue2+composition-api与Vue3' },
+                { text: 'Vue2中的组合式API', link: '/01-foundation/底层原理/Vue2中的组合式API' },
+                { text: 'Vue中响应式数据的存储', link: '/01-foundation/底层原理/vue中const定义的响应式数据存放在栈中还是堆中？' },
+              ],
+            },
+          ],
+        },
+      ],
+
+      // ─── 🚀 进阶知识与实践 ──────────────────────────────────
+      '/05-advanced/': [
+        {
+          text: '🚀 进阶知识与实践',
+          items: [
+            { text: '总览', link: '/05-advanced/' },
+            {
+              text: 'Antigravity',
+              link: '/05-advanced/Antigravity/',
+              collapsed: false,
+              items: [
+                { text: 'Antigravity CLI', link: '/05-advanced/Antigravity/Antigravity CLI' },
+              ],
+            },
+            {
+              text: 'SDD（规范驱动开发）',
+              link: '/05-advanced/SDD（规范驱动开发）/',
+              collapsed: false,
+              items: [
+                { text: '前端+AI协作开发SOP', link: '/05-advanced/SDD（规范驱动开发）/前端+AI协作开发SOP' },
+                { text: '前端AI Coding探索与心得', link: '/05-advanced/SDD（规范驱动开发）/前端AI Coding探索与心得' },
               ],
             },
           ],
@@ -77,97 +103,29 @@ export default defineConfig({
           items: [
             { text: '总览', link: '/02-pitfalls/' },
             {
-              text: '复杂需求实现',
-              link: '/02-pitfalls/complex-features/',
+              text: '复杂组件实现',
+              link: '/02-pitfalls/复杂组件实现/',
               collapsed: false,
               items: [
-                {
-                  text: '组件封装实战',
-                  link: '/02-pitfalls/complex-features/component-design',
-                },
-                {
-                  text: '状态抽离模式',
-                  link: '/02-pitfalls/complex-features/state-management',
-                },
+                { text: '分页勾选表格数据弹窗回显逻辑', link: '/02-pitfalls/复杂组件实现/分页勾选表格数据弹窗回显逻辑' },
               ],
             },
             {
-              text: 'Bug 排查录',
-              link: '/02-pitfalls/bug-hunter/',
-              collapsed: true,
-              items: [
-                {
-                  text: '诡异的缓存问题',
-                  link: '/02-pitfalls/bug-hunter/cache-weirdness',
-                },
-                {
-                  text: '那个崩溃的 iOS 浏览器',
-                  link: '/02-pitfalls/bug-hunter/ios-crash',
-                },
-              ],
-            },
-            {
-              text: '工具与环境',
-              link: '/02-pitfalls/tools-setup/',
-              collapsed: true,
-              items: [
-                {
-                  text: 'Vite 配置踩坑',
-                  link: '/02-pitfalls/tools-setup/vite-config',
-                },
-                {
-                  text: 'Git 工作流',
-                  link: '/02-pitfalls/tools-setup/git-workflow',
-                },
-              ],
-            },
-          ],
-        },
-      ],
-
-      // ─── 🌌 跨域探索 ──────────────────────────────────────────
-      '/03-exploration/': [
-        {
-          text: '🌌 跨域探索',
-          items: [
-            { text: '总览', link: '/03-exploration/' },
-            {
-              text: 'Python',
-              link: '/03-exploration/python/',
+              text: '组件封装实例',
+              link: '/02-pitfalls/组件封装实例/',
               collapsed: false,
               items: [
-                { text: '环境准备', link: '/03-exploration/python/setup' },
-                { text: '语法速览', link: '/03-exploration/python/syntax' },
+                { text: 'PageLayout：管理后台CURD页面样式组件', link: '/02-pitfalls/组件封装实例/PageLayout：管理后台CURD页面样式组件' },
+                { text: 'ResizeBar可调整大小面板', link: '/02-pitfalls/组件封装实例/ResizeBar可调整大小的面板或分隔功能' },
               ],
             },
             {
-              text: '后端基础',
-              link: '/03-exploration/backend-basics/',
-              collapsed: true,
+              text: '项目中遇到的问题',
+              link: '/02-pitfalls/项目中遇到的问题/',
+              collapsed: false,
               items: [
-                {
-                  text: 'HTTP 协议',
-                  link: '/03-exploration/backend-basics/http',
-                },
-                {
-                  text: '数据库基础',
-                  link: '/03-exploration/backend-basics/database',
-                },
-              ],
-            },
-            {
-              text: '计算机科学',
-              link: '/03-exploration/computer-science/',
-              collapsed: true,
-              items: [
-                {
-                  text: '算法刷题',
-                  link: '/03-exploration/computer-science/algorithms',
-                },
-                {
-                  text: '网络协议',
-                  link: '/03-exploration/computer-science/network',
-                },
+                { text: 'Safari 浏览器兼容问题', link: '/02-pitfalls/项目中遇到的问题/Safari浏览器兼容问题' },
+                { text: '组件挂载、销毁逻辑与路由跳转', link: '/02-pitfalls/项目中遇到的问题/组件挂载逻辑、销毁逻辑&路由跳转' },
               ],
             },
           ],
@@ -178,21 +136,24 @@ export default defineConfig({
       '/04-sandbox/': [
         {
           text: '🗃️ 拓展沙盒',
-          items: [{ text: '总览', link: '/04-sandbox/' }],
+          items: [
+            { text: '总览', link: '/04-sandbox/' },
+            { text: 'HiLegal官网', link: '/04-sandbox/HiLegal官网/' },
+            { text: 'HiLegal管理后台', link: '/04-sandbox/HiLegal管理后台/' },
+            { text: '个人博客', link: '/04-sandbox/个人博客/' },
+            { text: '睿契官网', link: '/04-sandbox/睿契官网/' },
+          ],
         },
       ],
 
-      // ─── 旧内容（保留）─────────────────────────────────────
-      '/projects/': [
+      // ─── 🛠️ 自用工具 ──────────────────────────────────────────
+      '/tools/': [
         {
-          text: '项目展示',
-          items: [{ text: '示例项目', link: '/projects/my-project' }],
-        },
-      ],
-      '/posts/': [
-        {
-          text: '技术博客',
-          items: [{ text: '我的第一篇文章', link: '/posts/first-post' }],
+          text: '🛠️ 自用工具',
+          items: [
+            { text: '总览', link: '/tools/' },
+            { text: '⏳ 倒计时时刻', link: '/tools/countdown' },
+          ],
         },
       ],
     },

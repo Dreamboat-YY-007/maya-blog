@@ -196,9 +196,6 @@ onBeforeUnmount(() => {
 <template>
   <section class="maya-countdown">
     <div class="countdown-card glass-card">
-      <h2 class="countdown-title">⏳ 倒计时时刻</h2>
-      <p class="countdown-desc">输入时 / 分 / 秒，点击开始，结束时满屏烟花为你绽放。</p>
-
       <div class="countdown-form">
         <div class="time-inputs">
           <label class="time-field">
@@ -289,12 +286,28 @@ onBeforeUnmount(() => {
 <style scoped lang="scss">
 .maya-countdown {
   max-width: 1152px;
-  margin: 48px auto 64px;
+  margin: 32px auto 48px;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .maya-countdown {
+    margin: 20px auto 32px;
+    padding: 0 16px;
+  }
 }
 
 .countdown-card {
   text-align: center;
   padding: 40px 32px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 640px) {
+  .countdown-card {
+    padding: 24px 16px;
+  }
 }
 
 .countdown-title {
