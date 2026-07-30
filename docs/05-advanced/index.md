@@ -2,11 +2,15 @@
 
 > 探索更深层次的架构设计、规范制定与前沿实践。
 
-## 子模块
+## 目录
 
 <div class="tool-list">
-  <a href="./sdd/" class="tool-link-item">
-    <span class="tool-name">SDD (规范驱动开发)</span>
-    <span class="tool-desc">— 规范与契约驱动的开发实践与流程</span>
+  <a href="./Antigravity/" class="tool-link-item">
+    <span class="tool-name">Antigravity</span>
+    <span class="tool-desc">— Antigravity CLI 等 AI 研发效能工具的进阶使用</span>
+  </a>
+  <a href="./SDD（规范驱动开发）/" class="tool-link-item">
+    <span class="tool-name">SDD（规范驱动开发）</span>
+    <span class="tool-desc">— AI 协作、开发 SOP 与规范契约驱动开发实践</span>
   </a>
 </div>

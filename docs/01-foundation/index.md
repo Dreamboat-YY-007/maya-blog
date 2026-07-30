@@ -2,19 +2,19 @@
 
 > 我的「魔法书」——系统化的原理沉淀。
 
-## 子模块
+## 目录
 
 <div class="tool-list">
-  <a href="./js-ts/" class="tool-link-item">
-    <span class="tool-name">JS / TS 原理</span>
-    <span class="tool-desc">— 语言层面的原理级知识点记录</span>
+  <a href="./Nuxt框架/" class="tool-link-item">
+    <span class="tool-name">Nuxt框架</span>
+    <span class="tool-desc">— Nuxt 3 / Nuxt 4 框架及生态实战与分层方案</span>
   </a>
-  <a href="./vue-ecosystem/" class="tool-link-item">
-    <span class="tool-name">Vue 生态</span>
-    <span class="tool-desc">— Vue 3 / Nuxt 4 等框架学习笔记</span>
+  <a href="./基础概念/" class="tool-link-item">
+    <span class="tool-name">基础概念</span>
+    <span class="tool-desc">— Jenkins, Next.js, Node/Nginx, pnpm, Docker 等前端工程与部署基础</span>
   </a>
-  <a href="./css-tricks/" class="tool-link-item">
-    <span class="tool-name">CSS Tricks</span>
-    <span class="tool-desc">— 样式与动画实现的碎片化记录</span>
+  <a href="./底层原理/" class="tool-link-item">
+    <span class="tool-name">底层原理</span>
+    <span class="tool-desc">— JS Document, Promise, Vue 响应式数据等深层底层原理</span>
   </a>
 </div>

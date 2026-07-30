@@ -50,6 +50,10 @@
   .text {
     font-weight: 700 !important;
     color: var(--maya-color-b) !important;
+
+    @media (min-width: 768px) {
+      white-space: nowrap !important;
+    }
   }
 
   .action .VPButton {
@@ -153,6 +157,28 @@
   padding: 36px 44px;
   box-shadow: var(--maya-shadow-card);
   margin-top: 12px;
+}
+
+.VPDoc.has-aside .content-container {
+  max-width: 703px !important; // Increased by 15px (original 688px)
+}
+
+.VPDoc:not(.has-sidebar) .content {
+  @media (min-width: 960px) {
+    max-width: 767px !important; // Increased by 15px (original 752px)
+  }
+  @media (min-width: 1440px) {
+    max-width: 799px !important; // Increased by 15px (original 784px)
+  }
+}
+
+.VPDoc:not(.has-sidebar) .container {
+  @media (min-width: 960px) {
+    max-width: 1007px !important; // Increased by 15px (original 992px)
+  }
+  @media (min-width: 1440px) {
+    max-width: 1119px !important; // Increased by 15px (original 1104px)
+  }
 }
 
 .vp-doc h1 {
